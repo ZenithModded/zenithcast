@@ -67,7 +67,7 @@ You can change the key in the controls of the game.
 
 <!-- powers:start -->
 
-**See the powers move.** Open a section. 24 of the 48 are here now, the rest follow.
+**See the powers move.** Open a section. 36 of the 48 are here now, the rest follow.
 
 <details>
 <summary><b>Magic Circles</b> (6 powers)</summary>
@@ -118,6 +118,32 @@ You can change the key in the controls of the game.
   <img src="media/powers/sword_graveyard.webp" alt="Sword Graveyard" width="49%">
   <img src="media/powers/bloodfire_spear.webp" alt="Bloodfire Spear" width="49%">
   <img src="media/powers/petal_bulwark.webp" alt="Petal Bulwark" width="49%">
+</p>
+</details>
+
+<details>
+<summary><b>Sword Spirits</b> (6 powers)</summary>
+<br>
+<p align="center">
+  <img src="media/powers/blade_bloom.webp" alt="Blade Bloom" width="49%">
+  <img src="media/powers/frozen_garden.webp" alt="Frozen Garden" width="49%">
+  <img src="media/powers/night_monolith.webp" alt="Night Monolith" width="49%">
+  <img src="media/powers/last_silence.webp" alt="Last Silence" width="49%">
+  <img src="media/powers/ink_mausoleum.webp" alt="Ink Mausoleum" width="49%">
+  <img src="media/powers/ashen_dead.webp" alt="Ashen Dead" width="49%">
+</p>
+</details>
+
+<details>
+<summary><b>Pirate Seas</b> (6 powers)</summary>
+<br>
+<p align="center">
+  <img src="media/powers/thunder_eclipse.webp" alt="Thunder Eclipse" width="49%">
+  <img src="media/powers/sky_fist.webp" alt="Sky Fist" width="49%">
+  <img src="media/powers/shatterquake.webp" alt="Shatterquake" width="49%">
+  <img src="media/powers/cinder_wyrm.webp" alt="Cinder Wyrm" width="49%">
+  <img src="media/powers/razor_dome.webp" alt="Razor Dome" width="49%">
+  <img src="media/powers/core_piercer.webp" alt="Core Piercer" width="49%">
 </p>
 </details>
 
