@@ -67,7 +67,7 @@ You can change the key in the controls of the game.
 
 <!-- powers:start -->
 
-**See the powers move.** Open a section. 18 of the 48 are here now, the rest follow.
+**See the powers move.** Open a section. 24 of the 48 are here now, the rest follow.
 
 <details>
 <summary><b>Magic Circles</b> (6 powers)</summary>
@@ -105,6 +105,19 @@ You can change the key in the controls of the game.
   <img src="media/powers/azure_warlord.webp" alt="Azure Warlord" width="49%">
   <img src="media/powers/forest_titan.webp" alt="Forest Titan" width="49%">
   <img src="media/powers/crimson_dragon_kick.webp" alt="Crimson Dragon Kick" width="49%">
+</p>
+</details>
+
+<details>
+<summary><b>Heroes of Legend</b> (6 powers)</summary>
+<br>
+<p align="center">
+  <img src="media/powers/golden_arsenal.webp" alt="Golden Arsenal" width="49%">
+  <img src="media/powers/blade_of_dawn.webp" alt="Blade of Dawn" width="49%">
+  <img src="media/powers/world_splitter.webp" alt="World Splitter" width="49%">
+  <img src="media/powers/sword_graveyard.webp" alt="Sword Graveyard" width="49%">
+  <img src="media/powers/bloodfire_spear.webp" alt="Bloodfire Spear" width="49%">
+  <img src="media/powers/petal_bulwark.webp" alt="Petal Bulwark" width="49%">
 </p>
 </details>
 
