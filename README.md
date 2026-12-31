@@ -67,7 +67,7 @@ You can change the key in the controls of the game.
 
 <!-- powers:start -->
 
-**See the powers move.** Open a section. 36 of the 48 are here now, the rest follow.
+**See all 48 powers move.** Open a section.
 
 <details>
 <summary><b>Magic Circles</b> (6 powers)</summary>
@@ -144,6 +144,32 @@ You can change the key in the controls of the game.
   <img src="media/powers/cinder_wyrm.webp" alt="Cinder Wyrm" width="49%">
   <img src="media/powers/razor_dome.webp" alt="Razor Dome" width="49%">
   <img src="media/powers/core_piercer.webp" alt="Core Piercer" width="49%">
+</p>
+</details>
+
+<details>
+<summary><b>Night Hunters</b> (6 powers)</summary>
+<br>
+<p align="center">
+  <img src="media/powers/raise_the_fallen.webp" alt="Raise the Fallen" width="49%">
+  <img src="media/powers/legion_of_night.webp" alt="Legion of Night" width="49%">
+  <img src="media/powers/night_wyvern.webp" alt="Night Wyvern" width="49%">
+  <img src="media/powers/hand_of_glass.webp" alt="Hand of Glass" width="49%">
+  <img src="media/powers/captive_sun.webp" alt="Captive Sun" width="49%">
+  <img src="media/powers/stone_king.webp" alt="Stone King" width="49%">
+</p>
+</details>
+
+<details>
+<summary><b>God</b> (6 powers)</summary>
+<br>
+<p align="center">
+  <img src="media/powers/touch_of_god.webp" alt="Touch of God" width="49%">
+  <img src="media/powers/world_verdict.webp" alt="World Verdict" width="49%">
+  <img src="media/powers/ten_thousand_worlds.webp" alt="Ten Thousand Worlds" width="49%">
+  <img src="media/powers/beyond.webp" alt="Endgame" width="49%">
+  <img src="media/powers/big_crunch.webp" alt="Big Crunch" width="49%">
+  <img src="media/powers/groundswell.webp" alt="Groundswell" width="49%">
 </p>
 </details>
 
