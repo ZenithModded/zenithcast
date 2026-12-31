@@ -21,8 +21,8 @@
 > **WARNING: bright flashes and fast flashing pictures.** Turn them off with *Flashes and impact frames* in the settings (Mods, Zenithcast, Config). Glow, screen shake and darkness can be turned down there too.
 
 <p align="center">
-  <img src="media/constellation-strike.webp" alt="Constellation Strike in motion: stars are joined into a constellation and blades of light fall from it" width="100%"><br>
-  <em>Constellation Strike, one of the 48 powers.</em>
+  <img src="media/three-powers.webp" alt="Three powers in motion: Big Crunch pulls galaxies together, Violet Erasure joins a red and a blue orb into a violet blast, Fivefold Halo stacks five rings and fires a beam through them" width="100%"><br>
+  <em>Big Crunch, Violet Erasure and Fivefold Halo, three of the 48 powers.</em>
 </p>
 
 <p align="center">
