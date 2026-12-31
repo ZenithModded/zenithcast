@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in Zenithcast does not work as it should, or the game crashed.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. One bug per report, please. The more exact you are, the faster it can be fixed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: I cast Fivefold Halo on a mountain and ...
+    validations:
+      required: true
+  - type: input
+    id: power
+    attributes:
+      label: Which power?
+      description: Leave this empty if it is not about one power.
+      placeholder: Fivefold Halo
+  - type: input
+    id: mod_version
+    attributes:
+      label: Zenithcast version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: neoforge_version
+    attributes:
+      label: NeoForge version
+      placeholder: 26.4.1.3-beta
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Single player
+        - A world opened to LAN
+        - A multiplayer server
+    validations:
+      required: true
+  - type: input
+    id: shaders
+    attributes:
+      label: Shaders and other mods
+      description: Your shader pack, and other mods if you use them (Sodium, Iris and so on).
+      placeholder: Complementary with Iris and Sodium, no other mods
+  - type: input
+    id: computer
+    attributes:
+      label: Computer
+      description: Windows, macOS or Linux, and your graphics card if you know it.
+      placeholder: Windows 11, RTX 3060
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: If the game crashed, paste the newest file from the `crash-reports` folder, or `logs/latest.log`. Both are in your Minecraft folder.
+      render: text

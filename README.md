@@ -145,6 +145,12 @@ Every power can also play as a show, with its own camera work.
 - It also works with shaders. It was tested with Sodium, Iris and Complementary.
 - This is a beta. Playing with more than one player has not been tested yet.
 
+## ![Found a bug?](media/header-10-found-a-bug.png)
+
+Tell us here: **[report a bug](https://github.com/ZenithModded/zenithcast/issues/new/choose)**. You need a free GitHub account for it. Say which power it was, which versions you play with and what you saw, and add the log if the game crashed. An idea for a new power or a change is welcome in the same place.
+
+Look at the [open reports](https://github.com/ZenithModded/zenithcast/issues) first, yours may already be there.
+
 ## ![Music](media/header-6-music.png)
 
 The songs are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All of them were changed: shortened, rearranged and mixed with our own sounds.

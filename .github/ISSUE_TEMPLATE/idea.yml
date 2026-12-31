@@ -1,0 +1,16 @@
+name: Idea
+description: An idea for a new power, or something you would like to see changed.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+      description: Describe it the way you see it in the game.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it make the mod better?
