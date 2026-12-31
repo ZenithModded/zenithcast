@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="media/powers-strip.jpg" alt="In-game screenshots of four powers: Event Horizon, Violet Erasure, Frozen Garden and Orbital Lance" width="100%">
+  <img src="media/powers-strip.jpg" alt="In-game screenshots of four powers: Storm Beast, Cinder Wyrm, Night Wyvern and Groundswell" width="100%">
 </p>
 
 ## ![Install](media/header-8-install.png)
