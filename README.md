@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZenithModded/zenithcast/raw/main/zenithcast-0.1.0.jar"><img src="media/download-button.png" alt="Download the mod: zenithcast-0.1.0.jar, 79 MB, beta" width="400"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/zenithcast"><img src="media/download-button.png" alt="Get Zenithcast on CurseForge" width="400"></a>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 You need Minecraft Java Edition **26.4.1** and [NeoForge](https://neoforged.net/) **26.4.1.3-beta** or newer.
 
 1. Install NeoForge for Minecraft 26.4.1. It adds a NeoForge profile to your launcher.
-2. Download [`zenithcast-0.1.0.jar`](https://github.com/ZenithModded/zenithcast/raw/main/zenithcast-0.1.0.jar) (79 MB).
+2. Download `zenithcast-0.1.0.jar` (79 MB) from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zenithcast).
 3. Put the file in the `mods` folder of your game. Make the folder if it is not there.
    - Windows: `%appdata%\.minecraft\mods`
    - Mac: `~/Library/Application Support/minecraft/mods`
