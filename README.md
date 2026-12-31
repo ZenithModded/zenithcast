@@ -65,6 +65,25 @@ You can change the key in the controls of the game.
   <img src="media/sections-b.png" alt="Ninja Arts, Heroes of Legend, Night Hunters and God" width="49%">
 </p>
 
+<!-- powers:start -->
+
+**See the powers move.** Open a section. 6 of the 48 are here now, the rest follow.
+
+<details>
+<summary><b>Magic Circles</b> (6 powers)</summary>
+<br>
+<p align="center">
+  <img src="media/powers/fivefold_halo.webp" alt="Fivefold Halo" width="49%">
+  <img src="media/powers/celestial_ring.webp" alt="Celestial Ring" width="49%">
+  <img src="media/powers/constellation_strike.webp" alt="Constellation Strike" width="49%">
+  <img src="media/powers/skyfall_meteor.webp" alt="Skyfall Meteor" width="49%">
+  <img src="media/powers/orbital_lance.webp" alt="Orbital Lance" width="49%">
+  <img src="media/powers/astral_greatsword.webp" alt="Astral Greatsword" width="49%">
+</p>
+</details>
+
+<!-- powers:end -->
+
 ## ![Watch it as a show](media/header-3-watch-as-a-show.png)
 
 Every power can also play as a show, with its own camera work.
