@@ -67,7 +67,7 @@ You can change the key in the controls of the game.
 
 <!-- powers:start -->
 
-**See the powers move.** Open a section. 6 of the 48 are here now, the rest follow.
+**See the powers move.** Open a section. 18 of the 48 are here now, the rest follow.
 
 <details>
 <summary><b>Magic Circles</b> (6 powers)</summary>
@@ -79,6 +79,32 @@ You can change the key in the controls of the game.
   <img src="media/powers/skyfall_meteor.webp" alt="Skyfall Meteor" width="49%">
   <img src="media/powers/orbital_lance.webp" alt="Orbital Lance" width="49%">
   <img src="media/powers/astral_greatsword.webp" alt="Astral Greatsword" width="49%">
+</p>
+</details>
+
+<details>
+<summary><b>Dark Sorcery</b> (6 powers)</summary>
+<br>
+<p align="center">
+  <img src="media/powers/violet_erasure.webp" alt="Violet Erasure" width="49%">
+  <img src="media/powers/event_horizon.webp" alt="Event Horizon" width="49%">
+  <img src="media/powers/thousand_cut_temple.webp" alt="Thousand Cut Temple" width="49%">
+  <img src="media/powers/inferno_arrow.webp" alt="Inferno Arrow" width="49%">
+  <img src="media/powers/unbroken_colossus.webp" alt="Unbroken Colossus" width="49%">
+  <img src="media/powers/spirit_drill.webp" alt="Spirit Drill" width="49%">
+</p>
+</details>
+
+<details>
+<summary><b>Ninja Arts</b> (6 powers)</summary>
+<br>
+<p align="center">
+  <img src="media/powers/moon_prison.webp" alt="Moon Prison" width="49%">
+  <img src="media/powers/world_repulse.webp" alt="World Repulse" width="49%">
+  <img src="media/powers/storm_beast.webp" alt="Storm Beast" width="49%">
+  <img src="media/powers/azure_warlord.webp" alt="Azure Warlord" width="49%">
+  <img src="media/powers/forest_titan.webp" alt="Forest Titan" width="49%">
+  <img src="media/powers/crimson_dragon_kick.webp" alt="Crimson Dragon Kick" width="49%">
 </p>
 </details>
 
