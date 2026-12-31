@@ -3,18 +3,20 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Minecraft-26.4.1-8f5cff?style=for-the-badge&labelColor=22104f" alt="Minecraft 26.4.1">
-  <img src="https://img.shields.io/badge/NeoForge-26.4.1.3--beta%20or%20newer-8f5cff?style=for-the-badge&labelColor=22104f" alt="NeoForge 26.4.1.3-beta or newer">
-  <img src="https://img.shields.io/badge/Java-25-8f5cff?style=for-the-badge&labelColor=22104f" alt="Java 25">
-  <img src="https://img.shields.io/badge/Side-client%20and%20server-8f5cff?style=for-the-badge&labelColor=22104f" alt="Client and server">
-  <img src="https://img.shields.io/badge/Price-free-8f5cff?style=for-the-badge&labelColor=22104f" alt="Free">
+  <a href="https://github.com/ZenithModded/zenithcast/raw/main/zenithcast-0.1.0.jar"><img src="media/download-button.png" alt="Download the mod: zenithcast-0.1.0.jar, 79 MB, beta" width="400"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZenithModded/zenithcast/raw/main/zenithcast-0.1.0.jar"><img src="https://img.shields.io/badge/Download-zenithcast--0.1.0.jar%20(beta)-e9ee4b?style=for-the-badge&labelColor=22104f" alt="Download zenithcast-0.1.0.jar (beta)" height="42"></a>
+  <sub>For Minecraft Java Edition on a computer. Not for Bedrock, phone or console.<br>On your phone now? Send this page to yourself and download it on your computer.</sub>
 </p>
 
-**48 powers on one wheel, and none of them are small.** Zenithcast is a free, anime-inspired fan mod for Minecraft. Call down a meteor, close a frozen garden over the land, open a black hole, or let the universe fall into one point.
+<p align="center">
+  <img src="https://img.shields.io/badge/Minecraft%20Java%20Edition-26.4.1-8f5cff?style=flat-square&labelColor=22104f" alt="Minecraft Java Edition 26.4.1">
+  <img src="https://img.shields.io/badge/NeoForge-26.4.1.3--beta%20or%20newer-8f5cff?style=flat-square&labelColor=22104f" alt="NeoForge 26.4.1.3-beta or newer">
+  <img src="https://img.shields.io/badge/Zenithcast-0.1.0%20beta-8f5cff?style=flat-square&labelColor=22104f" alt="Zenithcast 0.1.0 beta">
+</p>
+
+**48 powers on one wheel, and none of them are small.** Zenithcast is a free, anime-inspired fan mod for Minecraft Java Edition. Call down a meteor, close a frozen garden over the land, open a black hole, or let the universe fall into one point.
 
 > **WARNING: bright flashes and fast flashing pictures.** Turn them off with *Flashes and impact frames* in the settings (Mods, Zenithcast, Config). Glow, screen shake and darkness can be turned down there too.
 
@@ -26,6 +28,22 @@
 <p align="center">
   <img src="media/powers-strip.jpg" alt="In-game screenshots of four powers: Event Horizon, Violet Erasure, Frozen Garden and Orbital Lance" width="100%">
 </p>
+
+## ![Install](media/header-8-install.png)
+
+You need Minecraft Java Edition **26.4.1** and [NeoForge](https://neoforged.net/) **26.4.1.3-beta** or newer.
+
+1. Install NeoForge for Minecraft 26.4.1. It adds a NeoForge profile to your launcher.
+2. Download [`zenithcast-0.1.0.jar`](https://github.com/ZenithModded/zenithcast/raw/main/zenithcast-0.1.0.jar) (79 MB).
+3. Put the file in the `mods` folder of your game. Make the folder if it is not there.
+   - Windows: `%appdata%\.minecraft\mods`
+   - Mac: `~/Library/Application Support/minecraft/mods`
+   - Linux: `~/.minecraft/mods`
+4. Start the game with the NeoForge profile, open a world and hold **R**.
+
+The game runs on Java **25**. The Minecraft Launcher brings its own; in another launcher, choose Java 25.
+
+Playing on a server? The server and every player need the mod.
 
 ## ![How it works](media/header-1-how-it-works.png)
 
@@ -42,8 +60,6 @@ You can change the key in the controls of the game.
 
 ## ![The eight sections](media/header-2-eight-sections.png)
 
-Magic Circles, Dark Sorcery, Ninja Arts, Heroes of Legend, Sword Spirits, Pirate Seas, Night Hunters and God.
-
 <p align="center">
   <img src="media/sections-a.png" alt="Magic Circles, Dark Sorcery, Sword Spirits and Pirate Seas" width="49%">
   <img src="media/sections-b.png" alt="Ninja Arts, Heroes of Legend, Night Hunters and God" width="49%">
@@ -51,7 +67,7 @@ Magic Circles, Dark Sorcery, Ninja Arts, Heroes of Legend, Sword Spirits, Pirate
 
 ## ![Watch it as a show](media/header-3-watch-as-a-show.png)
 
-Every power also has a show with film cameras.
+Every power can also play as a show, with its own camera work.
 
 - Press **P** in the wheel for the preview mode: every power you choose plays as a show.
 - Or type `/zenithcast show <power>`. Stop it with `/zenithcast stop`.
@@ -63,33 +79,13 @@ Every power also has a show with film cameras.
 
 ## ![Good to know](media/header-4-good-to-know.png)
 
-- **The powers break blocks, a lot of them.** Try them in a world you can miss, or turn off *Break blocks* in the settings.
+- **The powers break blocks, a lot of them.** Try them in a world you don't mind losing, or turn off *Break blocks* in the settings.
 - `/zenithcast damage off` puts the land back after a show.
 - Damage, recharge time, glow, shake and flashes all have their own setting.
 - `/rtp` takes you to a random safe place, 500 to 5000 blocks away.
 - The mod is in English and Dutch.
 - It also works with shaders. It was tested with Sodium, Iris and Complementary.
 - This is a beta. Playing with more than one player has not been tested yet.
-
-<p align="center">
-  <img src="media/violet-erasure.jpg" alt="Violet Erasure tearing blocks out of a forest" width="49%">
-  <img src="media/frozen-garden.jpg" alt="Frozen Garden: ice closing over the land" width="49%"><br>
-  <em>Violet Erasure and Frozen Garden</em>
-</p>
-
-## ![Install](media/header-8-install.png)
-
-1. Install [NeoForge](https://neoforged.net/) 26.4.1.3-beta or newer for Minecraft 26.4.1.
-2. Download [`zenithcast-0.1.0.jar`](https://github.com/ZenithModded/zenithcast/raw/main/zenithcast-0.1.0.jar).
-3. Put it in the `mods` folder of your game. On a server, put it there too.
-4. Start the game with Java 25 and hold **R** in a world.
-
-## ![What you need](media/header-5-what-you-need.png)
-
-- Minecraft **26.4.1**
-- NeoForge **26.4.1.3-beta** or newer for that version
-- Java **25**
-- On a server, the server and every player need the mod.
 
 ## ![Music](media/header-6-music.png)
 
