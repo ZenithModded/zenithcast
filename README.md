@@ -207,6 +207,17 @@ Every power can also play as a show, with its own camera work.
 - It also works with shaders. It was tested with Sodium, Iris and Complementary.
 - This is a beta. Playing with more than one player has not been tested yet, and version 0.1.1 has not been tested on a Mac.
 
+### Settings
+
+On Fabric, type `/zenithcastsettings` or use Mod Menu. On NeoForge, go to Mods, Zenithcast, Config.
+
+- **Recharge time.** Turn it off and you never have to wait in survival.
+- **Damage.** Make the powers hit softer or harder.
+- **Break blocks.** Turn it off and the ground only cracks and glows for a while.
+- **Damage of shows.** Turn it off and the land is put back after a show.
+- **Flashes and impact frames.** Turn them off if flashing pictures bother you.
+- **Screen shake, Glow, Darkness and Quiet surroundings** during magic.
+
 ## ![Found a bug?](media/header-10-found-a-bug.png)
 
 Tell us here: **[report a bug](https://github.com/ZenithModded/zenithcast/issues/new/choose)**. You need a free GitHub account for it. Say which power it was, which versions you play with and what you saw, and add the log if the game crashed. An idea for a new power or a change is welcome in the same place.
