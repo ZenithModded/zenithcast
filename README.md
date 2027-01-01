@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Minecraft%20Java%20Edition-26.4.1-8f5cff?style=flat-square&labelColor=22104f" alt="Minecraft Java Edition 26.4.1">
-  <img src="https://img.shields.io/badge/NeoForge-26.4.1.3--beta%20or%20newer-8f5cff?style=flat-square&labelColor=22104f" alt="NeoForge 26.4.1.3-beta or newer">
-  <img src="https://img.shields.io/badge/Zenithcast-0.1.0%20beta-8f5cff?style=flat-square&labelColor=22104f" alt="Zenithcast 0.1.0 beta">
+  <img src="https://img.shields.io/badge/Minecraft%20Java%20Edition-1.21.11%20%7C%2026.1%20to%2026.4.1-8f5cff?style=flat-square&labelColor=22104f" alt="Minecraft Java Edition 1.21.11 and 26.1 to 26.4.1">
+  <img src="https://img.shields.io/badge/Loader-Fabric%20%7C%20NeoForge-8f5cff?style=flat-square&labelColor=22104f" alt="For Fabric and NeoForge">
+  <img src="https://img.shields.io/badge/Zenithcast-0.1.1%20beta-8f5cff?style=flat-square&labelColor=22104f" alt="Zenithcast 0.1.1 beta">
 </p>
 
 **48 powers on one wheel, and none of them are small.** Zenithcast is a free, anime-inspired fan mod for Minecraft Java Edition. Call down a meteor, close a frozen garden over the land, open a black hole, or let the universe fall into one point.
 
-> **WARNING: bright flashes and fast flashing pictures.** Turn them off with *Flashes and impact frames* in the settings (Mods, Zenithcast, Config). Glow, screen shake and darkness can be turned down there too.
+> **WARNING: bright flashes and fast flashing pictures.** Turn them off with *Flashes and impact frames* in the settings. On NeoForge, open Mods, Zenithcast, Config. On Fabric, type `/zenithcastsettings`, or use the mod Mod Menu. Glow, screen shake and darkness can be turned down there too.
 
 <p align="center">
   <img src="media/three-powers.webp" alt="Three powers in motion: Big Crunch pulls galaxies together, Violet Erasure joins a red and a blue orb into a violet blast, Fivefold Halo stacks five rings and fires a beam through them" width="100%"><br>
@@ -31,17 +31,27 @@
 
 ## ![Install](media/header-8-install.png)
 
-You need Minecraft Java Edition **26.4.1** and [NeoForge](https://neoforged.net/) **26.4.1.3-beta** or newer.
+You need Minecraft Java Edition **1.21.11** or **26.1 to 26.4.1**, with [Fabric](https://fabricmc.net/) or [NeoForge](https://neoforged.net/). Choose the file for your loader and your version:
 
-1. Install NeoForge for Minecraft 26.4.1. It adds a NeoForge profile to your launcher.
-2. Download `zenithcast-0.1.0.jar` (79 MB) from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zenithcast).
-3. Put the file in the `mods` folder of your game. Make the folder if it is not there.
+| Minecraft | File for Fabric | File for NeoForge | NeoForge version |
+|---|---|---|---|
+| 26.4.1 or 26.4 | `zenithcast-fabric-26.4.1-0.1.1.jar` | `zenithcast-neoforge-26.4.1-0.1.1.jar` | 26.4.0.34-beta or newer |
+| 26.3 | `zenithcast-fabric-26.3-0.1.1.jar` | `zenithcast-neoforge-26.3-0.1.1.jar` | 26.3.0.76 or newer |
+| 26.2 | `zenithcast-fabric-26.2-0.1.1.jar` | `zenithcast-neoforge-26.2-0.1.1.jar` | 26.2.0.57 or newer |
+| 26.1.2, 26.1.1 or 26.1 | `zenithcast-fabric-26.1.2-0.1.1.jar` | `zenithcast-neoforge-26.1.2-0.1.1.jar` | 26.1.0.19-beta or newer |
+| 1.21.11 | `zenithcast-fabric-1.21.11-0.1.1.jar` | `zenithcast-neoforge-1.21.11-0.1.1.jar` | 21.11.42 or newer |
+
+On Fabric you need Fabric Loader 0.20.1 or newer, and [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
+
+1. Install Fabric or NeoForge for your version of Minecraft. It adds a profile to your launcher.
+2. Download your file from the table (about 80 MB) from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zenithcast/files/all).
+3. Put the file in the `mods` folder of your game. Make the folder if it is not there. On Fabric, put Fabric API for your version of Minecraft in the same folder. If you have an older Zenithcast file there, take it out.
    - Windows: `%appdata%\.minecraft\mods`
    - Mac: `~/Library/Application Support/minecraft/mods`
    - Linux: `~/.minecraft/mods`
-4. Start the game with the NeoForge profile, open a world and hold **R**.
+4. Start the game with the Fabric or NeoForge profile, open a world and hold **R**.
 
-The game runs on Java **25**. The Minecraft Launcher brings its own; in another launcher, choose Java 25.
+Minecraft 1.21.11 runs on Java **21**, the other versions on Java **25**. The Minecraft Launcher brings its own; in another launcher, choose the right one yourself.
 
 Playing on a server? The server and every player need the mod.
 
@@ -195,7 +205,7 @@ Every power can also play as a show, with its own camera work.
 - `/rtp` takes you to a random safe place, 500 to 5000 blocks away.
 - The mod is in English and Dutch.
 - It also works with shaders. It was tested with Sodium, Iris and Complementary.
-- This is a beta. Playing with more than one player has not been tested yet.
+- This is a beta. Playing with more than one player has not been tested yet, and version 0.1.1 has not been tested on a Mac.
 
 ## ![Found a bug?](media/header-10-found-a-bug.png)
 
