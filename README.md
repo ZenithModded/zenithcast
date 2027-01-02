@@ -39,7 +39,7 @@ You need Minecraft Java Edition **1.21.11** or **26.1 to 26.4.1**, with [Fabric]
 | 26.3 | `zenithcast-fabric-26.3-0.1.1.jar` | `zenithcast-neoforge-26.3-0.1.1.jar` | 26.3.0.76 or newer |
 | 26.2 | `zenithcast-fabric-26.2-0.1.1.jar` | `zenithcast-neoforge-26.2-0.1.1.jar` | 26.2.0.57 or newer |
 | 26.1.2, 26.1.1 or 26.1 | `zenithcast-fabric-26.1.2-0.1.1.jar` | `zenithcast-neoforge-26.1.2-0.1.1.jar` | 26.1.0.19-beta or newer |
-| 1.21.11 | `zenithcast-fabric-1.21.11-0.1.1.jar` | `zenithcast-neoforge-1.21.11-0.1.1.jar` | 21.11.42 or newer |
+| 1.21.11 | `zenithcast-fabric-1.21.11-0.1.3.jar` | `zenithcast-neoforge-1.21.11-0.1.3.jar` | 21.11.42 or newer |
 
 On Fabric you need Fabric Loader 0.20.1 or newer, and [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
 
@@ -205,7 +205,7 @@ Every power can also play as a show, with its own camera work.
 - `/rtp` takes you to a random safe place, 500 to 5000 blocks away.
 - The mod is in English and Dutch.
 - It also works with shaders. It was tested with Sodium, Iris and Complementary.
-- This is a beta. Playing with more than one player has not been tested yet. On a Mac, use version 0.1.3 or newer. It was tested on a MacBook Pro with an M1 Pro chip.
+- This is a beta. Playing with more than one player has not been tested yet. On a Mac, use version 0.1.3 or newer if there is one for your Minecraft version. It was tested on a MacBook Pro with an M1 Pro chip.
 
 ### Settings
 
