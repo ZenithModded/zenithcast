@@ -13,12 +13,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Minecraft%20Java%20Edition-1.20.1%20%7C%201.21.1%20%7C%201.21.11%20%7C%2026.1%20to%2026.4.1-8f5cff?style=flat-square&labelColor=22104f" alt="Minecraft Java Edition 1.20.1, 1.21.1, 1.21.11 and 26.1 to 26.4.1">
   <img src="https://img.shields.io/badge/Loader-Fabric%20%7C%20NeoForge%20%7C%20Forge-8f5cff?style=flat-square&labelColor=22104f" alt="For Fabric, NeoForge and Forge">
-  <img src="https://img.shields.io/badge/Zenithcast-0.1.3%20beta-8f5cff?style=flat-square&labelColor=22104f" alt="Zenithcast 0.1.3 beta">
+  <img src="https://img.shields.io/badge/Zenithcast-0.2.0%20beta-8f5cff?style=flat-square&labelColor=22104f" alt="Zenithcast 0.2.0 beta">
 </p>
 
 **48 powers on one wheel, and none of them are small.** Zenithcast is a free, anime-inspired fan mod for Minecraft Java Edition. Call down a meteor, close a frozen garden over the land, open a black hole, or let the universe fall into one point.
 
-> **WARNING: bright flashes and fast flashing pictures.** Turn them off with *Flashes and impact frames* in the settings. On NeoForge and Forge, open Mods, Zenithcast, Config. On Fabric, type `/zenithcastsettings`, or use the mod Mod Menu. Glow, screen shake and darkness can be turned down there too.
+> **WARNING: bright flashes and fast flashing pictures.** Turn them off with *Flashes and impact frames* in the settings: hold **R** for the wheel and press **O**, then *Look and sound*. Glow, screen shake and darkness can be turned down there too.
 
 <p align="center">
   <img src="media/three-powers.webp" alt="Three powers in motion: Big Crunch pulls galaxies together, Violet Erasure joins a red and a blue orb into a violet blast, Fivefold Halo stacks five rings and fires a beam through them" width="100%"><br>
@@ -31,23 +31,23 @@
 
 ## ![Install](media/header-8-install.png)
 
-You need Minecraft Java Edition **1.20.1**, **1.21.1**, **1.21.11** or **26.1 to 26.4.1**, with [Fabric](https://fabricmc.net/) or [NeoForge](https://neoforged.net/). On 1.20.1 you need [Forge](https://files.minecraftforge.net/) instead. Choose the file for your loader and your version:
+You need Minecraft Java Edition **1.20.1**, **1.21.1**, **1.21.11** or **26.1 to 26.4.1**, with [Fabric](https://fabricmc.net/), [NeoForge](https://neoforged.net/) or [Forge](https://files.minecraftforge.net/). Choose the file for your loader and your version:
 
-| Minecraft | File for Fabric | File for NeoForge | NeoForge version |
+| Minecraft | Fabric | NeoForge | Forge |
 |---|---|---|---|
-| 26.4.1 or 26.4 | `zenithcast-fabric-26.4.1-0.1.1.jar` | `zenithcast-neoforge-26.4.1-0.1.1.jar` | 26.4.0.34-beta or newer |
-| 26.3 | `zenithcast-fabric-26.3-0.1.1.jar` | `zenithcast-neoforge-26.3-0.1.1.jar` | 26.3.0.76 or newer |
-| 26.2 | `zenithcast-fabric-26.2-0.1.3.jar` | `zenithcast-neoforge-26.2-0.1.3.jar` | 26.2.0.57 or newer |
-| 26.1.2, 26.1.1 or 26.1 | `zenithcast-fabric-26.1.2-0.1.3.jar` | `zenithcast-neoforge-26.1.2-0.1.3.jar` | 26.1.0.19-beta or newer |
-| 1.21.11 | `zenithcast-fabric-1.21.11-0.1.3.jar` | `zenithcast-neoforge-1.21.11-0.1.3.jar` | 21.11.42 or newer |
-| 1.21.1 | `zenithcast-fabric-1.21.1-0.1.3.jar` | `zenithcast-neoforge-1.21.1-0.1.3.jar` | 21.1.200 or newer |
+| 26.4.1 or 26.4 | `zenithcast-fabric-26.4.1-0.2.0.jar` | `zenithcast-neoforge-26.4.1-0.2.0.jar`<br>NeoForge 26.4.0.34-beta or newer | `zenithcast-forge-26.4.1-0.2.0.jar`<br>Forge 67 or newer |
+| 26.3 | `zenithcast-fabric-26.3-0.2.0.jar` | `zenithcast-neoforge-26.3-0.2.0.jar`<br>NeoForge 26.3.0.76 or newer | `zenithcast-forge-26.3-0.2.0.jar`<br>Forge 66 or newer |
+| 26.2 | `zenithcast-fabric-26.2-0.2.0.jar` | `zenithcast-neoforge-26.2-0.2.0.jar`<br>NeoForge 26.2.0.57 or newer | `zenithcast-forge-26.2-0.2.0.jar`<br>Forge 65 or newer |
+| 26.1.2, 26.1.1 or 26.1 | `zenithcast-fabric-26.1.2-0.2.0.jar` | `zenithcast-neoforge-26.1.2-0.2.0.jar`<br>NeoForge 26.1.0.19-beta or newer | `zenithcast-forge-26.1.2-0.2.0.jar`<br>Forge 62 or newer |
+| 1.21.11 | `zenithcast-fabric-1.21.11-0.2.0.jar` | `zenithcast-neoforge-1.21.11-0.2.0.jar`<br>NeoForge 21.11.42 or newer | `zenithcast-forge-1.21.11-0.2.0.jar`<br>Forge 61 or newer |
+| 1.21.1 | `zenithcast-fabric-1.21.1-0.2.0.jar` | `zenithcast-neoforge-1.21.1-0.2.0.jar`<br>NeoForge 21.1.200 or newer | none |
 
-For Minecraft 1.20.1 there is one file, for Forge: `zenithcast-forge-1.20.1-0.1.3.jar`. It needs Forge 47.4.0 or newer.
+For Minecraft 1.20.1 there is one file, for Forge: `zenithcast-forge-1.20.1-0.1.3.jar`. It needs Forge 47.4.0 or newer. It is still version 0.1.3, without the new settings of 0.2.0. To turn the flashes off there, open Mods, Zenithcast, Config.
 
 On Fabric you need [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) and Fabric Loader 0.20.1 or newer. For Minecraft 1.21.1, Fabric Loader 0.16.14 or newer is enough.
 
-1. Install Fabric or NeoForge (Forge on 1.20.1) for your version of Minecraft. It adds a profile to your launcher.
-2. Download your file from the table (about 63 to 80 MB) from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zenithcast/files/all).
+1. Install Fabric, NeoForge or Forge for your version of Minecraft. It adds a profile to your launcher.
+2. Download your file from the table (about 63 MB) from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zenithcast/files/all).
 3. Put the file in the `mods` folder of your game. Make the folder if it is not there. On Fabric, put Fabric API for your version of Minecraft in the same folder. If you have an older Zenithcast file there, take it out.
    - Windows: `%appdata%\.minecraft\mods`
    - Mac: `~/Library/Application Support/minecraft/mods`
@@ -204,22 +204,38 @@ Every power can also play as a show, with its own camera work.
 
 - **The powers break blocks, a lot of them.** Try them in a world you don't mind losing, or turn off *Break blocks* in the settings.
 - `/zenithcast damage off` puts the land back after a show.
-- Damage, recharge time, glow, shake and flashes all have their own setting.
-- `/rtp` takes you to a random safe place, 500 to 5000 blocks away.
+- Every power has its own settings. See Settings below.
+- `/zcrtp` takes you to a random safe place, 500 to 5000 blocks away.
 - The mod is in English and Dutch.
 - It also works with shaders. It was tested with Sodium, Iris and Complementary.
-- This is a beta. Playing with more than one player has not been tested yet. On a Mac, use version 0.1.3 or newer if there is one for your Minecraft version. It was tested on a MacBook Pro with an M1 Pro chip.
+- This is a beta. Playing with more than one player has only been tested a little.
+- It works on a Mac, tested with an M1 Pro and an M4 chip. The very first start can stand still for about half a minute on the title screen. Let it finish, it happens once.
 
 ### Settings
 
-On Fabric, type `/zenithcastsettings` or use Mod Menu. On NeoForge and Forge, go to Mods, Zenithcast, Config.
+**You don't have to change anything.** All 48 powers are open and free from the start. But if you want to play it your way, there is a lot you can set.
 
-- **Recharge time.** Turn it off and you never have to wait in survival.
-- **Damage.** Make the powers hit softer or harder.
-- **Break blocks.** Turn it off and the ground only cracks and glows for a while.
-- **Damage of shows.** Turn it off and the land is put back after a show.
-- **Flashes and impact frames.** Turn them off if flashing pictures bother you.
-- **Screen shake, Glow, Darkness and Quiet surroundings** during magic.
+**Open the settings:** hold **R** for the wheel and press **O**. Or go to Mods, Zenithcast, Config. On Fabric that button needs Mod Menu, or type `/zenithcastsettings`.
+
+<p align="center">
+  <img src="media/settings-world.jpg" alt="The settings screen of Zenithcast, open at World and players" width="100%"><br>
+  <em>The settings, open at World and players.</em>
+</p>
+
+- **Powers.** Set every power by itself: on or off, recharge, damage, range, breaking blocks and cost.
+- **Unlocking.** Want to earn your powers? Set "Powers at the start" to "To be earned". Then you unlock them with tasks, or with scrolls that you find in chests.
+- **Mana and costs.** Powers are free. You can also let players pay with mana, levels, hunger or an item you choose.
+- **World and players.** Rules for the whole world: damage, breaking blocks, recharge times, powers that hurt other players, claimed land, and dimensions without powers.
+- **Look and sound.** Only for you: volume of the powers, screen shake, glow, darkness, and flashes. Turn "Flashes and impact frames" off if flashing pictures bother you.
+
+Right click a setting to put it back to normal.
+
+**Three things people ask**
+- No waiting between powers: World and players, "Use recharge times" off.
+- Keep your land whole: World and players, "Break blocks" off.
+- Too loud: Look and sound, "Volume of powers".
+
+**On a server** the server decides the rules. Operators can change them in the same screen while you play. "Look and sound" always stays yours.
 
 ## ![Found a bug?](media/header-10-found-a-bug.png)
 
