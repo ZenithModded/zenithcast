@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Minecraft%20Java%20Edition-1.21.1%20%7C%201.21.11%20%7C%2026.1%20to%2026.4.1-8f5cff?style=flat-square&labelColor=22104f" alt="Minecraft Java Edition 1.21.1, 1.21.11 and 26.1 to 26.4.1">
-  <img src="https://img.shields.io/badge/Loader-Fabric%20%7C%20NeoForge-8f5cff?style=flat-square&labelColor=22104f" alt="For Fabric and NeoForge">
+  <img src="https://img.shields.io/badge/Minecraft%20Java%20Edition-1.20.1%20%7C%201.21.1%20%7C%201.21.11%20%7C%2026.1%20to%2026.4.1-8f5cff?style=flat-square&labelColor=22104f" alt="Minecraft Java Edition 1.20.1, 1.21.1, 1.21.11 and 26.1 to 26.4.1">
+  <img src="https://img.shields.io/badge/Loader-Fabric%20%7C%20NeoForge%20%7C%20Forge-8f5cff?style=flat-square&labelColor=22104f" alt="For Fabric, NeoForge and Forge">
   <img src="https://img.shields.io/badge/Zenithcast-0.1.3%20beta-8f5cff?style=flat-square&labelColor=22104f" alt="Zenithcast 0.1.3 beta">
 </p>
 
 **48 powers on one wheel, and none of them are small.** Zenithcast is a free, anime-inspired fan mod for Minecraft Java Edition. Call down a meteor, close a frozen garden over the land, open a black hole, or let the universe fall into one point.
 
-> **WARNING: bright flashes and fast flashing pictures.** Turn them off with *Flashes and impact frames* in the settings. On NeoForge, open Mods, Zenithcast, Config. On Fabric, type `/zenithcastsettings`, or use the mod Mod Menu. Glow, screen shake and darkness can be turned down there too.
+> **WARNING: bright flashes and fast flashing pictures.** Turn them off with *Flashes and impact frames* in the settings. On NeoForge and Forge, open Mods, Zenithcast, Config. On Fabric, type `/zenithcastsettings`, or use the mod Mod Menu. Glow, screen shake and darkness can be turned down there too.
 
 <p align="center">
   <img src="media/three-powers.webp" alt="Three powers in motion: Big Crunch pulls galaxies together, Violet Erasure joins a red and a blue orb into a violet blast, Fivefold Halo stacks five rings and fires a beam through them" width="100%"><br>
@@ -31,28 +31,30 @@
 
 ## ![Install](media/header-8-install.png)
 
-You need Minecraft Java Edition **1.21.1**, **1.21.11** or **26.1 to 26.4.1**, with [Fabric](https://fabricmc.net/) or [NeoForge](https://neoforged.net/). Choose the file for your loader and your version:
+You need Minecraft Java Edition **1.20.1**, **1.21.1**, **1.21.11** or **26.1 to 26.4.1**, with [Fabric](https://fabricmc.net/) or [NeoForge](https://neoforged.net/). On 1.20.1 you need [Forge](https://files.minecraftforge.net/) instead. Choose the file for your loader and your version:
 
 | Minecraft | File for Fabric | File for NeoForge | NeoForge version |
 |---|---|---|---|
 | 26.4.1 or 26.4 | `zenithcast-fabric-26.4.1-0.1.1.jar` | `zenithcast-neoforge-26.4.1-0.1.1.jar` | 26.4.0.34-beta or newer |
 | 26.3 | `zenithcast-fabric-26.3-0.1.1.jar` | `zenithcast-neoforge-26.3-0.1.1.jar` | 26.3.0.76 or newer |
-| 26.2 | `zenithcast-fabric-26.2-0.1.1.jar` | `zenithcast-neoforge-26.2-0.1.1.jar` | 26.2.0.57 or newer |
+| 26.2 | `zenithcast-fabric-26.2-0.1.3.jar` | `zenithcast-neoforge-26.2-0.1.3.jar` | 26.2.0.57 or newer |
 | 26.1.2, 26.1.1 or 26.1 | `zenithcast-fabric-26.1.2-0.1.3.jar` | `zenithcast-neoforge-26.1.2-0.1.3.jar` | 26.1.0.19-beta or newer |
 | 1.21.11 | `zenithcast-fabric-1.21.11-0.1.3.jar` | `zenithcast-neoforge-1.21.11-0.1.3.jar` | 21.11.42 or newer |
 | 1.21.1 | `zenithcast-fabric-1.21.1-0.1.3.jar` | `zenithcast-neoforge-1.21.1-0.1.3.jar` | 21.1.200 or newer |
 
+For Minecraft 1.20.1 there is one file, for Forge: `zenithcast-forge-1.20.1-0.1.3.jar`. It needs Forge 47.4.0 or newer.
+
 On Fabric you need [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) and Fabric Loader 0.20.1 or newer. For Minecraft 1.21.1, Fabric Loader 0.16.14 or newer is enough.
 
-1. Install Fabric or NeoForge for your version of Minecraft. It adds a profile to your launcher.
+1. Install Fabric or NeoForge (Forge on 1.20.1) for your version of Minecraft. It adds a profile to your launcher.
 2. Download your file from the table (about 80 MB) from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zenithcast/files/all).
 3. Put the file in the `mods` folder of your game. Make the folder if it is not there. On Fabric, put Fabric API for your version of Minecraft in the same folder. If you have an older Zenithcast file there, take it out.
    - Windows: `%appdata%\.minecraft\mods`
    - Mac: `~/Library/Application Support/minecraft/mods`
    - Linux: `~/.minecraft/mods`
-4. Start the game with the Fabric or NeoForge profile, open a world and hold **R**.
+4. Start the game with that profile, open a world and hold **R**.
 
-Minecraft 1.21.1 and 1.21.11 run on Java **21**, the other versions on Java **25**. The Minecraft Launcher brings its own; in another launcher, choose the right one yourself.
+Minecraft 1.20.1 runs on Java **17**. Minecraft 1.21.1 and 1.21.11 run on Java **21**, the other versions on Java **25**. The Minecraft Launcher brings its own; in another launcher, choose the right one yourself.
 
 Playing on a server? The server and every player need the mod.
 
@@ -210,7 +212,7 @@ Every power can also play as a show, with its own camera work.
 
 ### Settings
 
-On Fabric, type `/zenithcastsettings` or use Mod Menu. On NeoForge, go to Mods, Zenithcast, Config.
+On Fabric, type `/zenithcastsettings` or use Mod Menu. On NeoForge and Forge, go to Mods, Zenithcast, Config.
 
 - **Recharge time.** Turn it off and you never have to wait in survival.
 - **Damage.** Make the powers hit softer or harder.
