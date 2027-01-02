@@ -41,8 +41,7 @@ You need Minecraft Java Edition **1.20.1**, **1.21.1**, **1.21.11** or **26.1 to
 | 26.1.2, 26.1.1 or 26.1 | `zenithcast-fabric-26.1.2-0.2.0.jar` | `zenithcast-neoforge-26.1.2-0.2.0.jar`<br>NeoForge 26.1.0.19-beta or newer | `zenithcast-forge-26.1.2-0.2.0.jar`<br>Forge 62 or newer |
 | 1.21.11 | `zenithcast-fabric-1.21.11-0.2.0.jar` | `zenithcast-neoforge-1.21.11-0.2.0.jar`<br>NeoForge 21.11.42 or newer | `zenithcast-forge-1.21.11-0.2.0.jar`<br>Forge 61 or newer |
 | 1.21.1 | `zenithcast-fabric-1.21.1-0.2.0.jar` | `zenithcast-neoforge-1.21.1-0.2.0.jar`<br>NeoForge 21.1.200 or newer | none |
-
-For Minecraft 1.20.1 there is one file, for Forge: `zenithcast-forge-1.20.1-0.1.3.jar`. It needs Forge 47.4.0 or newer. It is still version 0.1.3, without the new settings of 0.2.0. To turn the flashes off there, open Mods, Zenithcast, Config.
+| 1.20.1 | none | none | `zenithcast-forge-1.20.1-0.2.0.jar`<br>Forge 47.4.0 or newer |
 
 On Fabric you need [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) and Fabric Loader 0.20.1 or newer. For Minecraft 1.21.1, Fabric Loader 0.16.14 or newer is enough.
 
