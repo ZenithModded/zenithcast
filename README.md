@@ -205,7 +205,7 @@ Every power can also play as a show, with its own camera work.
 - `/rtp` takes you to a random safe place, 500 to 5000 blocks away.
 - The mod is in English and Dutch.
 - It also works with shaders. It was tested with Sodium, Iris and Complementary.
-- This is a beta. Playing with more than one player has not been tested yet, and version 0.1.1 has not been tested on a Mac.
+- This is a beta. Playing with more than one player has not been tested yet. On a Mac, use version 0.1.3 or newer. It was tested on a MacBook Pro with an M1 Pro chip.
 
 ### Settings
 
