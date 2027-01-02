@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Minecraft%20Java%20Edition-1.20.1%20%7C%201.21.1%20%7C%201.21.11%20%7C%2026.1%20to%2026.4.1-8f5cff?style=flat-square&labelColor=22104f" alt="Minecraft Java Edition 1.20.1, 1.21.1, 1.21.11 and 26.1 to 26.4.1">
   <img src="https://img.shields.io/badge/Loader-Fabric%20%7C%20NeoForge%20%7C%20Forge-8f5cff?style=flat-square&labelColor=22104f" alt="For Fabric, NeoForge and Forge">
-  <img src="https://img.shields.io/badge/Zenithcast-0.2.0%20beta-8f5cff?style=flat-square&labelColor=22104f" alt="Zenithcast 0.2.0 beta">
+  <img src="https://img.shields.io/badge/Zenithcast-0.2.1%20beta-8f5cff?style=flat-square&labelColor=22104f" alt="Zenithcast 0.2.1 beta">
 </p>
 
 **48 powers on one wheel, and none of them are small.** Zenithcast is a free, anime-inspired fan mod for Minecraft Java Edition. Call down a meteor, close a frozen garden over the land, open a black hole, or let the universe fall into one point.
@@ -35,13 +35,13 @@ You need Minecraft Java Edition **1.20.1**, **1.21.1**, **1.21.11** or **26.1 to
 
 | Minecraft | Fabric | NeoForge | Forge |
 |---|---|---|---|
-| 26.4.1 or 26.4 | `zenithcast-fabric-26.4.1-0.2.0.jar` | `zenithcast-neoforge-26.4.1-0.2.0.jar`<br>NeoForge 26.4.0.34-beta or newer | `zenithcast-forge-26.4.1-0.2.0.jar`<br>Forge 67 or newer |
-| 26.3 | `zenithcast-fabric-26.3-0.2.0.jar` | `zenithcast-neoforge-26.3-0.2.0.jar`<br>NeoForge 26.3.0.76 or newer | `zenithcast-forge-26.3-0.2.0.jar`<br>Forge 66 or newer |
-| 26.2 | `zenithcast-fabric-26.2-0.2.0.jar` | `zenithcast-neoforge-26.2-0.2.0.jar`<br>NeoForge 26.2.0.57 or newer | `zenithcast-forge-26.2-0.2.0.jar`<br>Forge 65 or newer |
-| 26.1.2, 26.1.1 or 26.1 | `zenithcast-fabric-26.1.2-0.2.0.jar` | `zenithcast-neoforge-26.1.2-0.2.0.jar`<br>NeoForge 26.1.0.19-beta or newer | `zenithcast-forge-26.1.2-0.2.0.jar`<br>Forge 62 or newer |
-| 1.21.11 | `zenithcast-fabric-1.21.11-0.2.0.jar` | `zenithcast-neoforge-1.21.11-0.2.0.jar`<br>NeoForge 21.11.42 or newer | `zenithcast-forge-1.21.11-0.2.0.jar`<br>Forge 61 or newer |
-| 1.21.1 | `zenithcast-fabric-1.21.1-0.2.0.jar` | `zenithcast-neoforge-1.21.1-0.2.0.jar`<br>NeoForge 21.1.200 or newer | none |
-| 1.20.1 | none | none | `zenithcast-forge-1.20.1-0.2.0.jar`<br>Forge 47.4.0 or newer |
+| 26.4.1 or 26.4 | `zenithcast-fabric-26.4.1-0.2.1.jar` | `zenithcast-neoforge-26.4.1-0.2.1.jar`<br>NeoForge 26.4.0.34-beta or newer | `zenithcast-forge-26.4.1-0.2.1.jar`<br>Forge 67 or newer |
+| 26.3 | `zenithcast-fabric-26.3-0.2.1.jar` | `zenithcast-neoforge-26.3-0.2.1.jar`<br>NeoForge 26.3.0.76 or newer | `zenithcast-forge-26.3-0.2.1.jar`<br>Forge 66 or newer |
+| 26.2 | `zenithcast-fabric-26.2-0.2.1.jar` | `zenithcast-neoforge-26.2-0.2.1.jar`<br>NeoForge 26.2.0.57 or newer | `zenithcast-forge-26.2-0.2.1.jar`<br>Forge 65 or newer |
+| 26.1.2, 26.1.1 or 26.1 | `zenithcast-fabric-26.1.2-0.2.1.jar` | `zenithcast-neoforge-26.1.2-0.2.1.jar`<br>NeoForge 26.1.0.19-beta or newer | `zenithcast-forge-26.1.2-0.2.1.jar`<br>Forge 62 or newer |
+| 1.21.11 | `zenithcast-fabric-1.21.11-0.2.1.jar` | `zenithcast-neoforge-1.21.11-0.2.1.jar`<br>NeoForge 21.11.42 or newer | `zenithcast-forge-1.21.11-0.2.1.jar`<br>Forge 61 or newer |
+| 1.21.1 | `zenithcast-fabric-1.21.1-0.2.1.jar` | `zenithcast-neoforge-1.21.1-0.2.1.jar`<br>NeoForge 21.1.200 or newer | none |
+| 1.20.1 | none | none | `zenithcast-forge-1.20.1-0.2.1.jar`<br>Forge 47.4.0 or newer |
 
 On Fabric you need [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) and Fabric Loader 0.20.1 or newer. For Minecraft 1.21.1, Fabric Loader 0.16.14 or newer is enough.
 
