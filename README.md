@@ -47,7 +47,7 @@ For Minecraft 1.20.1 there is one file, for Forge: `zenithcast-forge-1.20.1-0.1.
 On Fabric you need [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) and Fabric Loader 0.20.1 or newer. For Minecraft 1.21.1, Fabric Loader 0.16.14 or newer is enough.
 
 1. Install Fabric or NeoForge (Forge on 1.20.1) for your version of Minecraft. It adds a profile to your launcher.
-2. Download your file from the table (about 80 MB) from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zenithcast/files/all).
+2. Download your file from the table (about 63 to 80 MB) from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zenithcast/files/all).
 3. Put the file in the `mods` folder of your game. Make the folder if it is not there. On Fabric, put Fabric API for your version of Minecraft in the same folder. If you have an older Zenithcast file there, take it out.
    - Windows: `%appdata%\.minecraft\mods`
    - Mac: `~/Library/Application Support/minecraft/mods`
